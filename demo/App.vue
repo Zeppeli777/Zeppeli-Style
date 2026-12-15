@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { defineAsyncComponent, ref, onMounted, onUnmounted } from 'vue'
+import { defineAsyncComponent, ref, watch, onMounted, onUnmounted } from 'vue'
 import { ZpNav, ZpPanel, ZpSteelBall, ZpSteelBall3D, ZpProgress, ZpIcon, ZpChart, ZpDrawer } from '../src'
-import { ZpBadge, ZpCodeBlock, ZpTabs, ZpTimeline } from '../src'
+import { ZpBadge, ZpCodeBlock, ZpTabs, ZpTimeline, ZpAtmosphere } from '../src'
 
 const ComponentCatalog = defineAsyncComponent(() => import('./ComponentCatalog.vue'))
 const links = [
@@ -12,6 +12,15 @@ const links = [
 ] as const
 const page = ref(window.location.hash || '#home')
 const progress = ref(62)
+const cinema = ref(localStorage.getItem('zeppeli-texture') !== 'flat')
+watch(
+  cinema,
+  value => {
+    document.documentElement.dataset.zpTexture = value ? 'cinema' : 'flat'
+    localStorage.setItem('zeppeli-texture', value ? 'cinema' : 'flat')
+  },
+  { immediate: true },
+)
 const projectTabs = [
   { value: 'overview', label: '进度概览' },
   { value: 'stages', label: '赛段日志' },
@@ -47,9 +56,21 @@ onUnmounted(() => window.removeEventListener('hashchange', navigate))
 </script>
 
 <template>
+  <ZpAtmosphere scope="page" />
   <div class="site">
     <ZpNav :links="links" :current="page" sticky>
       <template #brand><a class="brand" href="#home"><ZpSteelBall :size="33" /> Zeppeli Style</a></template>
+      <template #actions>
+        <button
+          class="texture-switch"
+          type="button"
+          :aria-pressed="cinema"
+          :aria-label="cinema ? '切换为素面平涂质感' : '切换为西部映画质感'"
+          @click="cinema = !cinema"
+        >
+          {{ cinema ? '✦ 映画' : '◻ 素面' }}
+        </button>
+      </template>
     </ZpNav>
     <main v-if="page === '#journal'" class="journal">
       <a href="#home">← 首页</a>
@@ -89,7 +110,7 @@ onUnmounted(() => window.removeEventListener('hashchange', navigate))
         </template>
         <template #usage>
           <ZpPanel><h2 class="log-title">在页面中插入进度条</h2>
-            <p>从 zeppeli-style 导入 ZpProgress，并在应用入口引入组件库样式。</p>
+            <p>从 zeppeli-style 导入 ZpProgress，并在应用入口引入组件库样式。如需切换为素面平涂样式，可在根元素设置 data-zp-texture="flat"。</p>
             <ZpCodeBlock title="Vue · 进度条" :code="progressExample" />
           </ZpPanel>
         </template>
@@ -98,10 +119,14 @@ onUnmounted(() => window.removeEventListener('hashchange', navigate))
     <ComponentCatalog v-else-if="page === '#catalog'" />
     <main v-else>
       <section class="cover">
-        <div class="cover-copy"><h1>Golden<br><em>Spin</em></h1><p>杰洛风格的 Vue 组件库</p>
-          <a class="cover-link" href="#project">打开组件试验台 <ZpIcon name="arrow" /></a></div>
+        <div class="cover-copy">
+          <h1>Golden<br><em>Spin</em></h1>
+          <p>杰洛风格的 Vue 组件库</p>
+          <a class="cover-link" href="#project">打开组件试验台 <ZpIcon name="arrow" /></a>
+        </div>
         <div class="plate">
-          <svg viewBox="0 0 324 200" class="spiral" aria-hidden="true"><path d="M200 0v200m0-76h124m-76 0v76m0-47h76" opacity=".55"/>
+          <svg viewBox="0 0 324 200" class="spiral" aria-hidden="true">
+            <path d="M200 0v200m0-76h124m-76 0v76m0-47h76" opacity=".46"/>
             <path d="M0 200A200 200 0 0 1 200 0a124 124 0 0 1 124 124 76 76 0 0 1-76 76 47 47 0 0 1-47-47 29 29 0 0 1 29-29"/>
           </svg>
           <ZpSteelBall3D :size="440" />
@@ -109,10 +134,16 @@ onUnmounted(() => window.removeEventListener('hashchange', navigate))
         </div>
       </section>
       <div class="cards">
-        <ZpPanel><ZpBadge tone="gold">精选手记</ZpBadge><h2><a href="#journal">球面上的六道刻线</a></h2>
-          <p>从封面插图到阅读进度标记，记录一枚铁球的两种尺度。</p><a href="#journal">阅读设计手记 →</a></ZpPanel>
-        <ZpPanel background="grid"><ZpProgress label="组件样板进度示例" :value="progress" />
-          <a href="#project">查看图表与进度控件 →</a></ZpPanel>
+        <ZpPanel>
+          <ZpBadge tone="gold">精选手记</ZpBadge>
+          <h2><a href="#journal">球面上的六道刻线</a></h2>
+          <p>从封面插图到阅读进度标记，记录一枚铁球的两种尺度。</p>
+          <a href="#journal">阅读设计手记 →</a>
+        </ZpPanel>
+        <ZpPanel background="grid">
+          <ZpProgress label="组件样板进度示例" :value="progress" />
+          <a href="#project">查看图表与进度控件 →</a>
+        </ZpPanel>
       </div>
     </main>
     <footer>Zeppeli Style</footer>

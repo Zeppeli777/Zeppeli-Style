@@ -61,6 +61,11 @@ import 'zeppeli-style/style.css'
 | `ZpTabs` | 传入 `label` 和 `{ value, label }[]`。每项用同名插槽填充内容，可通过 `v-model` 读取或设置选中项。 |
 | `ZpTimeline` | 传入 `label` 和 `items`，每个节点含唯一 `id`、`title`、可选 `detail` 和 `state`（`complete`、`current` 或 `upcoming`）。 |
 | `ZpCodeBlock` | 传入纯文本 `code` 和可选标题 `title`。复制受限时，组件选中代码供手动复制。 |
+| `ZpAtmosphere` | 西部手稿映画氛围层（35mm 胶片颗粒、暖金浮尘与 137.5° 黄金角火星），`scope` 支持 `page` 或 `container`，自动遵循减少动态偏好。 |
+
+## 材质与质感开关
+
+组件默认启用 1890s 西部手稿质感（做旧羊皮纸、四角黄铜暗钉、石版双层阴影、氧化铜绿锻钢与敲打金箔）。如需素面平涂样式，可在根元素或局部容器设置 `data-zp-texture="flat"`，也可通过 `--zp-grain-opacity`、`--zp-rivet-opacity`、`--zp-dust-opacity` 调节强度。
 
 ## 验证
 

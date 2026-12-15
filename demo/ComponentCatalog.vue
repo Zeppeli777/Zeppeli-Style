@@ -26,6 +26,7 @@ const entries = [
   ['ZpIcon', '线性图标', '图标与装饰'],
   ['ZpSteelBall', '铁球图标', '图标与装饰'],
   ['ZpSteelBall3D', '三维铁球', '图标与装饰'],
+  ['ZpAtmosphere', '西部映画氛围层', '图标与装饰'],
 ] as const
 const examples = import.meta.glob<Component>('./examples/*.vue', { eager: true, import: 'default' })
 const sources = import.meta.glob<string>('./examples/*.vue', { eager: true, query: '?raw', import: 'default' })
