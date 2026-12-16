@@ -60,27 +60,44 @@
   --zp-status-info: var(--zp-purple-500);
   --zp-ball-edge: var(--zp-ink-900);
   --zp-track-default: var(--zp-paper-200);
-  /* 1890s 羊皮手稿 / 铜绿锻钢 / 胶片质感令牌 */
-  --zp-grain-opacity: 0.26;
+  /* 1890s 羊皮测绘图 / 栗棕马鞍压花皮 / 敲打古金箔 / 氧化锻钢 / 深紫丝绒质感令牌 */
+  --zp-grain-opacity: 0.34;
   --zp-vignette-opacity: 1;
   --zp-dust-opacity: 1;
   --zp-rivet-opacity: 1;
-  --zp-grain-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.54'/%3E%3C/svg%3E");
+  --zp-grain-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.58'/%3E%3C/svg%3E");
+  --zp-paper-relief: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.042' numOctaves='4' stitchTiles='stitch' result='n'/%3E%3CfeDiffuseLighting in='n' lighting-color='%23f7e8c6' surfaceScale='2.1'%3E%3CfeDistantLight azimuth='42' elevation='58'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)' opacity='0.44'/%3E%3C/svg%3E");
+  --zp-leather-relief: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='l'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.14' numOctaves='4' stitchTiles='stitch' result='n'/%3E%3CfeDiffuseLighting in='n' lighting-color='%23b57d4d' surfaceScale='3.2'%3E%3CfeDistantLight azimuth='44' elevation='50'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23l)' opacity='0.46'/%3E%3C/svg%3E");
+  --zp-hammered-gold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.11' numOctaves='3' stitchTiles='stitch' result='n'/%3E%3CfeDiffuseLighting in='n' lighting-color='%23ffe99e' surfaceScale='3.6'%3E%3CfeDistantLight azimuth='38' elevation='54'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.42'/%3E%3C/svg%3E");
+  --zp-forged-steel: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.08 0.22' numOctaves='4' stitchTiles='stitch' result='n'/%3E%3CfeDiffuseLighting in='n' lighting-color='%2388b8a4' surfaceScale='2.9'%3E%3CfeDistantLight azimuth='40' elevation='52'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)' opacity='0.44'/%3E%3C/svg%3E");
+  --zp-velvet-nap: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='v'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.62' numOctaves='3' stitchTiles='stitch' result='n'/%3E%3CfeDiffuseLighting in='n' lighting-color='%238754ad' surfaceScale='1.6'%3E%3CfeDistantLight azimuth='45' elevation='48'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23v)' opacity='0.28'/%3E%3C/svg%3E");
+  --zp-survey-grid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cpath d='M96 0H0v96' fill='none' stroke='%238a6234' stroke-opacity='.18' stroke-width='1'/%3E%3Cpath d='M48 0v96M0 48h96' fill='none' stroke='%238a6234' stroke-opacity='.08' stroke-width='1'/%3E%3Cpath d='M44 48h8M48 44v8' fill='none' stroke='%236f4a20' stroke-opacity='.24' stroke-width='1'/%3E%3C/svg%3E");
   --zp-parchment-texture:
-    radial-gradient(ellipse 90% 62% at 6% 4%, rgb(255 232 174 / .68), transparent 64%),
-    radial-gradient(ellipse 76% 66% at 96% 94%, rgb(139 94 52 / .25), transparent 64%),
-    radial-gradient(ellipse 55% 46% at 76% 16%, rgb(92 58 135 / .08), transparent 60%),
-    repeating-linear-gradient(0deg, rgb(124 79 43 / .034) 0 1px, transparent 1px 6px),
-    repeating-linear-gradient(90deg, rgb(124 79 43 / .02) 0 1px, transparent 1px 18px);
+    radial-gradient(ellipse 92% 66% at 8% 4%, rgb(255 236 184 / .62), transparent 60%),
+    radial-gradient(ellipse 84% 72% at 96% 94%, rgb(132 84 36 / .36), transparent 62%),
+    radial-gradient(ellipse 68% 64% at 4% 96%, rgb(146 98 46 / .28), transparent 58%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, transparent 62%, rgb(116 74 30 / .24) 100%),
+    var(--zp-survey-grid),
+    var(--zp-paper-relief);
   --zp-panel-texture:
-    linear-gradient(155deg, rgb(255 252 242 / .82) 0%, rgb(234 218 188 / .48) 100%),
-    repeating-linear-gradient(0deg, rgb(112 73 50 / .028) 0 1px, transparent 1px 5px);
+    radial-gradient(ellipse 110% 80% at 14% 6%, rgb(255 251 238 / .72), transparent 65%),
+    radial-gradient(ellipse 95% 85% at 94% 96%, rgb(156 112 58 / .24), transparent 64%),
+    linear-gradient(158deg, rgb(252 245 228 / .84) 0%, rgb(233 214 180 / .68) 100%),
+    var(--zp-paper-relief);
+  --zp-leather-texture:
+    radial-gradient(ellipse 76% 64% at 24% 18%, rgb(186 122 66 / .36), transparent 60%),
+    radial-gradient(ellipse 88% 82% at 88% 92%, rgb(26 11 4 / .58), transparent 64%),
+    radial-gradient(ellipse 110% 110% at 50% 48%, transparent 50%, rgb(22 10 4 / .52) 100%),
+    var(--zp-leather-relief),
+    linear-gradient(148deg, #7f4e2a 0%, #61391c 46%, #442511 82%, #351b0b 100%);
   --zp-velvet-texture:
-    radial-gradient(circle at 28% 36%, rgb(244 208 106 / .28) 0%, transparent 48%),
-    radial-gradient(circle at 86% 84%, rgb(46 138 102 / .24) 0%, transparent 56%),
-    radial-gradient(ellipse 88% 92% at 50% 40%, #4b2d70 0%, #2a1642 68%, #180c29 100%),
-    repeating-linear-gradient(60deg, rgb(255 255 255 / .03) 0 1px, transparent 1px 3px);
-  --zp-vignette-bg: radial-gradient(ellipse 86% 86% at 50% 48%, transparent 52%, rgb(96 62 28 / .22) 100%);
+    radial-gradient(ellipse 42% 88% at 22% 38%, rgb(244 208 106 / .22) 0%, transparent 56%),
+    linear-gradient(124deg, transparent 10%, rgb(138 78 186 / .26) 24%, rgb(20 6 34 / .48) 40%, rgb(118 64 166 / .28) 58%, rgb(16 5 28 / .52) 76%, rgb(132 76 178 / .22) 92%),
+    radial-gradient(ellipse 90% 94% at 48% 42%, #47216b 0%, #2a1144 64%, #150724 100%),
+    var(--zp-velvet-nap);
+  --zp-vignette-bg: radial-gradient(ellipse 88% 88% at 50% 46%, transparent 46%, rgb(86 52 20 / .34) 100%);
+  /* 立体球头黄铜铆钉（单钉，收紧边缘留足抗锯齿圆度） */
+  --zp-brass-rivet: radial-gradient(circle at 38% 34%, #fff8d6 0 16%, #e4b64c 36%, #9b6c19 60%, #452b06 74%, rgb(20 10 2 / .48) 82%, transparent 88%);
   /* 字体 */
   --zp-font-display: 'Rye', 'MiSans', Georgia, serif;
   --zp-font-heading: Georgia, 'MiSans', 'PingFang SC', 'Microsoft YaHei', serif;
@@ -99,18 +116,28 @@
   --zp-radius-md: 8px;
   --zp-radius-lg: 14px;
   --zp-radius-full: 999px;
-  /* 阴影 */
+  /* 物理四层纵深阴影 */
   --zp-shadow-card:
-    4px 4px 0 rgb(54 39 24 / .16),
-    0 14px 28px -12px rgb(43 31 19 / .32),
-    inset 0 1px 0 rgb(255 254 248 / .92),
-    inset 0 0 24px rgb(176 138 86 / .1);
+    0 2px 0 #b89a6a,
+    0 4px 0 #8d6e42,
+    6px 14px 28px -8px rgb(38 24 10 / .44),
+    2px 6px 10px -2px rgb(43 28 12 / .26),
+    inset 0 1.5px 0 rgb(255 252 240 / .92),
+    inset 0 -2px 5px rgb(138 98 48 / .24),
+    inset 0 0 28px rgb(156 110 52 / .18);
   --zp-shadow-well:
-    inset 0 2px 4px rgb(59 41 22 / .28),
-    inset 0 0 0 1px rgb(124 88 48 / .24),
-    0 1px 0 rgb(255 253 246 / .85);
-  --zp-shadow-pop: 0 16px 36px rgb(34 18 54 / .32);
-  --zp-shadow-comic: 3px 3px 0 var(--zp-ink-900), 5px 5px 0 rgb(196 152 58 / .34);
+    inset 0 3px 6px rgb(42 26 10 / .36),
+    inset 0 1px 2px rgb(34 20 8 / .34),
+    inset 0 0 0 1px rgb(118 82 40 / .32),
+    0 1.5px 0 rgb(255 252 242 / .88);
+  --zp-shadow-pop:
+    0 2px 0 #9f8154,
+    0 22px 44px -8px rgb(28 14 42 / .48),
+    0 6px 14px rgb(38 22 10 / .24);
+  --zp-shadow-comic:
+    0 3px 0 #16100b,
+    3px 5px 10px rgb(28 18 8 / .44),
+    0 10px 20px -6px rgb(28 18 8 / .32);
   /* 兼容别名 */
   --zp-green: var(--zp-verdigris-500);
   --zp-purple: var(--zp-purple-500);
@@ -139,12 +166,12 @@
 
 .zp-steel-ball { display: inline-block; vertical-align: middle; }
 
-/* 羊皮纸石版套印面板 + 四角黄铜暗钉 */
+/* 羊皮纸厚卡 / 测绘格 / 做旧栗棕马鞍压花棋盘皮面板 + 立体圆头黄铜铆钉 */
 .zp-panel {
   position: relative;
   box-sizing: border-box;
-  padding: clamp(1rem, 3vw, 2rem);
-  border: 1.5px solid var(--zp-border-default);
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border: 1.5px solid #ad8e60;
   border-radius: var(--zp-radius-lg);
   background-color: var(--zp-surface-card);
   background-image: var(--zp-panel-texture);
@@ -155,23 +182,79 @@
 .zp-panel::after {
   content: '';
   position: absolute;
-  left: 9px;
-  right: 9px;
-  height: 7px;
+  left: 11px;
+  right: 11px;
+  height: 11px;
+  z-index: 2;
   pointer-events: none;
   opacity: var(--zp-rivet-opacity);
   background:
-    radial-gradient(circle at 3.5px 3.5px, #fff2c2 0 1.2px, #cfa03b 2.2px, #6a480e 3.2px, transparent 3.6px) left center / 7px 7px no-repeat,
-    radial-gradient(circle at 3.5px 3.5px, #fff2c2 0 1.2px, #cfa03b 2.2px, #6a480e 3.2px, transparent 3.6px) right center / 7px 7px no-repeat;
+    var(--zp-brass-rivet) left center / 11px 11px no-repeat,
+    var(--zp-brass-rivet) right center / 11px 11px no-repeat;
+  filter: drop-shadow(0 1.5px 1.5px rgb(24 14 4 / .48));
 }
-.zp-panel::before { top: 9px; }
-.zp-panel::after { bottom: 9px; }
+.zp-panel::before { top: 10px; }
+.zp-panel::after { bottom: 10px; }
 .zp-grid {
   background-image:
-    linear-gradient(90deg, rgb(124 79 43 / .12) 1px, transparent 1px),
-    linear-gradient(rgb(124 79 43 / .12) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(124 79 43 / .16) 1px, transparent 1px),
+    linear-gradient(rgb(124 79 43 / .16) 1px, transparent 1px),
     var(--zp-panel-texture);
-  background-size: 22px 22px, 22px 22px, 100% 100%;
+  background-size: 22px 22px, 22px 22px, 100% 100%, 100% 100%, 100% 100%, 240px 240px;
+}
+
+/* 做旧栗棕马鞍压花棋盘皮面板（Distressed chestnut saddle leather） */
+.zp-leather {
+  padding-bottom: clamp(3rem, 4.5vw, 3.6rem);
+  border: 2px solid #2b1508;
+  background-color: #5b351b;
+  background-image: var(--zp-leather-texture);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 220px 220px, 100% 100%;
+  color: #f9edd4;
+  box-shadow:
+    0 3px 0 #261206,
+    0 5px 0 #170a03,
+    8px 18px 34px -8px rgb(26 12 4 / .62),
+    2px 6px 12px rgb(26 12 4 / .36),
+    inset 0 2px 1px rgb(214 152 96 / .36),
+    inset 0 -3px 6px rgb(18 8 2 / .64),
+    inset 0 0 0 6px rgb(34 16 6 / .26),
+    inset 0 0 0 7.5px rgb(198 144 82 / .34);
+  overflow: hidden;
+}
+.zp-leather > * { position: relative; z-index: 1; }
+.zp-leather a { color: #f8d87c; }
+.zp-leather h2, .zp-leather h3 { color: #fff6e2; text-shadow: 0 2px 3px rgb(22 10 3 / .68); }
+.zp-leather p { color: #ead8ba; text-shadow: 0 1px 1px rgb(22 10 3 / .52); }
+.zp-leather::before {
+  /* 顶部立体双铜钉 + 四周手工蜡线压凹缝线 */
+  inset: 7px;
+  height: auto;
+  border-radius: calc(var(--zp-radius-lg) - 6px);
+  border: 1.5px dashed rgb(214 168 106 / .52);
+  box-shadow: inset 0 0 0 1px rgb(24 10 3 / .42), 0 0 0 1px rgb(24 10 3 / .34);
+  background:
+    var(--zp-brass-rivet) 5px 5px / 11px 11px no-repeat,
+    var(--zp-brass-rivet) calc(100% - 5px) 5px / 11px 11px no-repeat,
+    var(--zp-brass-rivet) 5px calc(100% - 5px) / 11px 11px no-repeat,
+    var(--zp-brass-rivet) calc(100% - 5px) calc(100% - 5px) / 11px 11px no-repeat;
+}
+.zp-leather::after {
+  /* 热压凹陷马鞍皮棋盘格纹带（Debossed checkerboard） */
+  left: 14px;
+  right: 14px;
+  top: auto;
+  bottom: 18px;
+  height: 22px;
+  opacity: calc(var(--zp-rivet-opacity) * .82);
+  border-radius: 3px;
+  filter: none;
+  background:
+    linear-gradient(180deg, rgb(16 7 2 / .34), rgb(188 128 70 / .14)),
+    repeating-conic-gradient(rgb(28 13 5 / .56) 0 25%, rgb(146 92 48 / .22) 0 50%) 0 0 / 14px 14px;
+  box-shadow:
+    inset 0 2px 3px rgb(16 6 2 / .64),
+    0 1px 0 rgb(212 156 96 / .28);
 }
 .zp-nav, .zp-nav-links, .zp-action, .zp-drawer header, .zp-progress-label {
   display: flex;
@@ -180,67 +263,87 @@
 }
 .zp-nav, .zp-progress-label, .zp-drawer header { justify-content: space-between; }
 
-/* 按钮：石版漫画描边 + 氧化锻钢/敲打金箔立体质感 */
+/* 按钮：重型双层斜角氧化铜绿锻钢 / 敲打古金箔立体铸造质感 */
 .zp-action {
   display: inline-flex;
   justify-content: center;
   gap: .5em;
-  padding: .55rem 1rem;
-  min-height: 40px;
-  border: 2px solid var(--zp-border-strong);
+  padding: .58rem 1.12rem;
+  min-height: 42px;
+  border: 2px solid #132520;
   border-radius: var(--zp-radius-md);
-  background:
-    repeating-linear-gradient(115deg, rgb(255 250 228 / .07) 0 2px, transparent 2px 6px),
-    linear-gradient(180deg, #43a57d 0%, var(--zp-brand-primary) 56%, var(--zp-brand-primary-hover) 100%);
-  color: var(--zp-text-inverse);
+  background-color: #2b5a4d;
+  background-image:
+    var(--zp-forged-steel),
+    radial-gradient(ellipse 85% 58% at 28% 12%, rgb(180 226 206 / .36), transparent 60%),
+    linear-gradient(180deg, #528775 0%, #316455 48%, #1d443a 88%, #16342c 100%);
+  color: #f6fbf8;
   box-shadow:
     var(--zp-shadow-comic),
-    inset 0 1px 0 rgb(220 246 232 / .48),
-    inset 0 -2px 2px rgb(12 40 30 / .45);
-  text-shadow: 0 1px 1px rgb(12 34 25 / .65);
-  font: 650 .95rem/1.2 var(--zp-font-body);
-  letter-spacing: .02em;
+    inset 0 2px 0 rgb(198 235 218 / .56),
+    inset 0 0 0 2px rgb(92 148 128 / .34),
+    inset 0 -3px 3px rgb(8 24 20 / .62);
+  text-shadow: 0 1px 2px rgb(6 18 14 / .82);
+  font: 700 .95rem/1.2 var(--zp-font-body);
+  letter-spacing: .03em;
   text-decoration: none;
   cursor: pointer;
   user-select: none;
   transition: transform .12s ease, box-shadow .12s ease, filter .14s ease, background-color .12s ease;
 }
 .zp-action:hover:not(:disabled) {
-  transform: translate(-1px, -1px);
+  transform: translateY(-1.5px);
   box-shadow:
-    4px 4px 0 var(--zp-ink-900),
-    6px 6px 0 rgb(227 168 28 / .45),
-    inset 0 1px 0 rgb(228 250 238 / .62);
-  filter: brightness(1.05);
+    0 4.5px 0 #16100b,
+    4px 8px 16px rgb(22 14 6 / .48),
+    inset 0 2px 0 rgb(216 245 230 / .68),
+    inset 0 0 0 2px rgb(118 176 154 / .42),
+    inset 0 -3px 3px rgb(8 24 20 / .56);
+  filter: brightness(1.06);
 }
 .zp-action:active:not(:disabled) {
-  transform: translate(2px, 2px);
-  box-shadow: 1px 1px 0 var(--zp-ink-900);
+  transform: translateY(2px);
+  box-shadow:
+    0 1px 0 #16100b,
+    inset 0 2px 5px rgb(6 18 14 / .62);
 }
-.zp-action:disabled { opacity: .55; cursor: default; }
+.zp-action:disabled { opacity: .74; filter: saturate(.52) brightness(.9); cursor: default; }
 .zp-action-secondary,
 .zp-action-outline {
-  background: linear-gradient(180deg, #fffdf6 0%, var(--zp-paper-100) 100%);
+  border-color: #6c512d;
+  background-color: var(--zp-paper-100);
+  background-image:
+    var(--zp-paper-relief),
+    linear-gradient(180deg, #fffdf4 0%, #ead6b0 56%, #d3ba8c 100%);
   color: var(--zp-text-primary);
-  text-shadow: none;
+  text-shadow: 0 1px 0 rgb(255 253 246 / .82);
   box-shadow:
-    var(--zp-shadow-comic),
-    inset 0 1px 0 rgb(255 255 255 / .9);
+    0 3px 0 #6c512d,
+    2px 6px 12px rgb(42 26 10 / .24),
+    inset 0 1.5px 0 rgb(255 255 255 / .94),
+    inset 0 -2px 3px rgb(138 102 52 / .32);
 }
 .zp-action-secondary:hover:not(:disabled),
 .zp-action-outline:hover:not(:disabled) {
-  background: linear-gradient(180deg, #fffaf0 0%, var(--zp-paper-200) 100%);
+  background-image:
+    var(--zp-paper-relief),
+    linear-gradient(180deg, #fffaf0 0%, #e4cca0 100%);
 }
 .zp-action-gold {
-  background:
-    repeating-linear-gradient(90deg, rgb(255 255 255 / .09) 0 1px, transparent 1px 4px),
-    linear-gradient(180deg, #fbe291 0%, var(--zp-gold-500) 56%, #b27b0e 100%);
-  color: var(--zp-ink-900);
-  text-shadow: 0 1px 0 rgb(255 252 232 / .55);
+  border-color: #543705;
+  background-color: #d69c1c;
+  background-image:
+    var(--zp-hammered-gold),
+    radial-gradient(ellipse 80% 55% at 26% 12%, rgb(255 252 224 / .55), transparent 58%),
+    linear-gradient(180deg, #fce28b 0%, #dfa425 46%, #ae750d 86%, #8c5c08 100%);
+  color: #241604;
+  text-shadow: 0 1px 0 rgb(255 248 214 / .72), 0 -1px 1px rgb(92 58 6 / .28);
   box-shadow:
-    var(--zp-shadow-comic),
-    inset 0 1px 0 rgb(255 254 238 / .8),
-    inset 0 -2px 2px rgb(105 68 6 / .38);
+    0 3px 0 #3f2803,
+    3px 7px 14px rgb(68 42 4 / .44),
+    inset 0 2px 0 rgb(255 252 228 / .84),
+    inset 0 0 0 2px rgb(248 210 106 / .46),
+    inset 0 -3px 3px rgb(92 58 4 / .56);
 }
 .zp-action-gold:hover:not(:disabled) { filter: brightness(1.06); }
 .zp-action-ghost {
@@ -255,15 +358,19 @@
   border-color: var(--zp-border-strong);
   box-shadow: var(--zp-shadow-comic);
 }
-.zp-action-ghost:active:not(:disabled) { box-shadow: 1px 1px 0 var(--zp-ink-900); }
+.zp-action-ghost:active:not(:disabled) { box-shadow: 0 1px 0 var(--zp-ink-900); }
 .zp-action-dark {
-  background:
-    repeating-linear-gradient(60deg, rgb(255 255 255 / .03) 0 1px, transparent 1px 3px),
-    linear-gradient(180deg, #4b2d70 0%, var(--zp-surface-dark) 64%, #1a0e2b 100%);
-  color: var(--zp-text-inverse);
+  border-color: #160926;
+  background-color: #2a1444;
+  background-image: var(--zp-velvet-texture);
+  color: #fcf1d4;
+  text-shadow: 0 1px 2px rgb(10 4 20 / .82);
   box-shadow:
-    var(--zp-shadow-comic),
-    inset 0 1px 0 rgb(244 208 106 / .36);
+    0 3px 0 #120620,
+    3px 7px 16px rgb(20 8 36 / .52),
+    inset 0 1.5px 0 rgb(244 208 106 / .44),
+    inset 0 0 0 2px rgb(146 98 202 / .26),
+    inset 0 -3px 4px rgb(10 4 20 / .68);
 }
 .zp-action-dark:hover:not(:disabled) { filter: brightness(1.1); }
 .zp-action-sm { min-height: 32px; padding: .35rem .7rem; font-size: .85rem; }
@@ -440,94 +547,137 @@
   .zp-sidebar ul { max-height: 12rem; }
 }
 
-/* 凹槽羊皮黄铜进度轨 + 滚动铜绿铁球 */
+/* 重铸青铜刻度凹槽进度轨 + 滚动氧化锻钢铁球 */
 .zp-progress { padding: .35rem 0 .75rem; color: var(--zp-text-primary); }
-.zp-progress-label { margin-bottom: .85rem; }
-.zp-progress-label b { font: 600 .85rem/1 var(--zp-font-label); letter-spacing: .04em; color: var(--zp-brand-primary-hover); }
-.zp-track, .zp-fill { height: 8px; border-radius: var(--zp-radius-full); }
+.zp-progress-label { margin-bottom: .95rem; }
+.zp-progress-label b {
+  font: 700 .86rem/1 var(--zp-font-label);
+  letter-spacing: .05em;
+  color: var(--zp-brand-primary-hover);
+  text-shadow: 0 1px 0 rgb(255 252 240 / .8);
+}
+.zp-track, .zp-fill { height: 14px; border-radius: var(--zp-radius-full); }
 .zp-track {
+  position: relative;
   margin-inline: 11px;
-  background: var(--zp-track-default);
-  box-shadow: var(--zp-shadow-well);
+  padding: 2px;
+  box-sizing: border-box;
+  border: 1.5px solid #6e5229;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 10px, rgb(230 198 128 / .24) 10px 11px),
+    linear-gradient(180deg, #271b10 0%, #3d2c1b 55%, #4d3924 100%);
+  box-shadow:
+    inset 0 3px 6px rgb(10 6 2 / .72),
+    inset 0 -1px 0 rgb(232 198 122 / .28),
+    0 2px 0 rgb(255 252 242 / .82),
+    0 4px 10px -2px rgb(42 26 10 / .28);
 }
 .zp-fill {
   position: relative;
-  background: linear-gradient(180deg, #4cb48b 0%, var(--zp-brand-primary) 62%, var(--zp-brand-primary-hover) 100%);
-  box-shadow: inset 0 1px 0 rgb(218 245 230 / .55), 0 0 10px rgb(46 138 102 / .34);
+  height: 100%;
+  background-color: #2f6c58;
+  background-image:
+    var(--zp-forged-steel),
+    linear-gradient(180deg, #6ab597 0%, #377b63 48%, #1e4b3d 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgb(216 248 232 / .64),
+    inset 0 -1.5px 2px rgb(10 30 24 / .62),
+    0 0 12px rgb(68 168 128 / .48);
   transition: width .16s ease;
 }
 .zp-fill-checker {
   background:
-    linear-gradient(180deg, rgb(255 255 255 / .22), rgb(14 42 32 / .28)),
-    repeating-conic-gradient(var(--zp-brand-primary) 0 25%, var(--zp-verdigris-100) 0 50%) 0 0 / 10px 10px;
+    linear-gradient(180deg, rgb(255 255 255 / .26), rgb(12 36 28 / .34)),
+    repeating-conic-gradient(#367c63 0 25%, #c5dfd2 0 50%) 0 0 / 10px 10px;
 }
 .zp-fill img {
   position: absolute;
-  right: -11px;
+  right: -13px;
   top: 50%;
+  width: 26px;
+  height: 26px;
   transform: translateY(-50%) rotate(var(--zp-ball-angle, 0deg));
-  filter: drop-shadow(0 2px 3px rgb(24 38 30 / .46)) drop-shadow(0 0 6px rgb(244 208 106 / .42));
+  filter: drop-shadow(0 3px 4px rgb(14 24 20 / .62)) drop-shadow(0 0 8px rgb(244 208 106 / .46));
   transition: transform .18s linear;
 }
 .zp-chart { margin: 0; color: var(--zp-text-primary); }
 .zp-chart figcaption { font-weight: 650; }
 .zp-chart small { font-weight: 400; color: var(--zp-text-secondary); }
 
-/* 敲打金箔 / 铜绿 / 丝绒 / 马鞍皮格纹徽章 */
+/* 敲打古金箔 / 氧化锻钢 / 深紫丝绒 / 马鞍压花皮徽章 */
 .zp-badge {
   display: inline-flex;
   align-items: center;
   gap: .4em;
   max-width: 100%;
-  padding: .18em .85em;
+  padding: .24em .95em;
   border-radius: var(--zp-radius-full);
-  line-height: 1.6;
+  line-height: 1.55;
   font-size: .78em;
-  font-weight: 700;
-  letter-spacing: .03em;
+  font-weight: 750;
+  letter-spacing: .04em;
   overflow-wrap: anywhere;
-  box-shadow: 0 2px 5px rgb(43 31 19 / .22), inset 0 1px 0 rgb(255 255 245 / .4);
+  box-shadow:
+    0 2px 0 rgb(26 16 6 / .44),
+    0 5px 10px -2px rgb(26 16 6 / .36),
+    inset 0 1.5px 0 rgb(255 252 238 / .52),
+    inset 0 -2px 2px rgb(18 10 4 / .32);
 }
 .zp-badge-dot { width: .55em; height: .55em; flex: none; border-radius: 50%; background: currentColor; }
 .zp-badge-green {
-  color: var(--zp-text-inverse);
-  border: 1px solid var(--zp-verdigris-900);
-  background: linear-gradient(180deg, #3e9d78 0%, var(--zp-verdigris-700) 100%);
+  color: #f3fbf7;
+  border: 1.5px solid #10241f;
+  background-color: #29594b;
+  background-image: var(--zp-forged-steel), linear-gradient(180deg, #4b826f 0%, #244f42 100%);
+  text-shadow: 0 1px 1px rgb(8 20 16 / .75);
 }
 .zp-badge-purple {
-  color: var(--zp-text-inverse);
-  border: 1px solid var(--zp-purple-900);
-  background: linear-gradient(180deg, #865eb9 0%, var(--zp-purple-700) 100%);
+  color: #fcf1d6;
+  border: 1.5px solid #1c0b30;
+  background-color: #3c1c60;
+  background-image: var(--zp-velvet-nap), linear-gradient(180deg, #6e3f9e 0%, #341752 100%);
+  text-shadow: 0 1px 1px rgb(14 4 26 / .75);
 }
 .zp-badge-gold {
-  color: var(--zp-ink-900);
-  border: 1px solid #8a5e0a;
-  background: linear-gradient(180deg, #fce8a4 0%, #e1aa26 60%, #b98313 100%);
-  box-shadow: 0 2px 6px rgb(138 94 10 / .32), inset 0 1px 0 rgb(255 255 242 / .8);
+  color: #261704;
+  border: 1.5px solid #634207;
+  background-color: #dca324;
+  background-image:
+    var(--zp-hammered-gold),
+    linear-gradient(180deg, #fde89a 0%, #dea222 54%, #a8700c 100%);
+  text-shadow: 0 1px 0 rgb(255 250 220 / .72);
+  box-shadow:
+    0 2px 0 #4d3204,
+    0 5px 12px -2px rgb(46 28 2 / .5),
+    inset 0 1.5px 0 rgb(255 252 228 / .88),
+    inset 0 -2px 2px rgb(98 62 4 / .48);
 }
 .zp-badge-brown {
-  color: var(--zp-text-inverse);
-  border: 1px solid var(--zp-brown-900);
-  background: linear-gradient(180deg, #98673a 0%, var(--zp-brown-700) 100%);
+  color: #f9edd4;
+  border: 1.5px solid #2b1508;
+  background-color: #6b3f20;
+  background-image: var(--zp-leather-relief), linear-gradient(180deg, #8b552e 0%, #4e2b13 100%);
+  text-shadow: 0 1px 1px rgb(24 10 2 / .72);
 }
 .zp-badge-rust {
-  color: var(--zp-text-inverse);
-  border: 1px solid var(--zp-rust-700);
-  background: linear-gradient(180deg, #c25736 0%, var(--zp-rust-700) 100%);
+  color: #fff4ec;
+  border: 1.5px solid #4c1a0c;
+  background: linear-gradient(180deg, #c65836 0%, #863119 100%);
+  text-shadow: 0 1px 1px rgb(42 12 4 / .65);
 }
 .zp-badge-ink {
-  color: var(--zp-text-inverse);
-  border: 1px solid #16110d;
-  background: linear-gradient(180deg, #43372d 0%, var(--zp-ink-900) 100%);
+  color: #f9f0dc;
+  border: 1.5px solid #0e0a07;
+  background: linear-gradient(180deg, #473a2f 0%, #1d1611 100%);
 }
 .zp-badge-checker {
-  color: var(--zp-ink-900);
-  border: 1.5px solid var(--zp-border-strong);
+  color: #1c1108;
+  border: 1.5px solid #2b180b;
   background:
-    linear-gradient(180deg, rgb(255 245 224 / .25), rgb(59 38 18 / .22)),
-    repeating-conic-gradient(var(--zp-paper-0) 0 25%, #b58454 0 50%) 0 0 / 8px 8px;
-  text-shadow: 0 0 4px var(--zp-paper-0), 0 0 3px var(--zp-paper-0);
-  box-shadow: 2px 2px 0 rgb(43 35 28 / .24), inset 0 1px 0 rgb(255 255 255 / .75);
+    linear-gradient(180deg, rgb(255 248 232 / .42), rgb(62 36 16 / .18)),
+    repeating-conic-gradient(#faf2df 0 25%, #c59666 0 50%) 0 0 / 8px 8px;
+  text-shadow: 0 0 6px #faf2df, 0 0 4px #faf2df, 0 1px 0 #fffdf6;
+  box-shadow: 2px 2px 0 rgb(43 35 28 / .3), inset 0 1px 0 rgb(255 255 255 / .84);
 }
 
 .zp-tab-list { display: flex; flex-wrap: wrap; gap: .25rem; border-bottom: 1.5px solid var(--zp-border-default); }
@@ -623,19 +773,36 @@
 [data-zp-texture="flat"] .zp-atmosphere {
   display: none;
 }
+[data-zp-texture="flat"] .zp-panel { border-color: var(--zp-border-default); }
+[data-zp-texture="flat"] .zp-leather {
+  background-color: var(--zp-brown-700);
+  background-image: none;
+  border-color: var(--zp-ink-900);
+  box-shadow: var(--zp-shadow-card);
+}
+[data-zp-texture="flat"] .zp-leather h2,
+[data-zp-texture="flat"] .zp-leather p { text-shadow: none; }
 [data-zp-texture="flat"] .zp-action {
   background: var(--zp-brand-primary);
+  border-color: var(--zp-border-strong);
   text-shadow: none;
 }
 [data-zp-texture="flat"] .zp-action-secondary,
 [data-zp-texture="flat"] .zp-action-outline { background: var(--zp-surface-card); }
-[data-zp-texture="flat"] .zp-action-gold { background: var(--zp-gold-500); }
+[data-zp-texture="flat"] .zp-action-gold { background: var(--zp-gold-500); text-shadow: none; }
 [data-zp-texture="flat"] .zp-action-dark { background: var(--zp-surface-dark); }
-[data-zp-texture="flat"] .zp-action-ghost { background: transparent; box-shadow: none; }
-[data-zp-texture="flat"] .zp-fill { background: var(--zp-brand-primary); box-shadow: none; }
-[data-zp-texture="flat"] .zp-fill img { filter: none; }
+[data-zp-texture="flat"] .zp-action-ghost { background: transparent; box-shadow: none; border-color: transparent; }
+[data-zp-texture="flat"] .zp-track {
+  height: 8px;
+  padding: 0;
+  border: 0;
+  background: var(--zp-track-default);
+  box-shadow: none;
+}
+[data-zp-texture="flat"] .zp-fill { height: 8px; background: var(--zp-brand-primary); box-shadow: none; }
+[data-zp-texture="flat"] .zp-fill img { width: 22px; height: 22px; right: -11px; filter: none; }
 [data-zp-texture="flat"] .zp-code-block { background-image: none; border: 0; box-shadow: var(--zp-shadow-card); }
-[data-zp-texture="flat"] .zp-badge { box-shadow: none; border-color: transparent; }
+[data-zp-texture="flat"] .zp-badge { background-image: none; box-shadow: none; border-color: transparent; text-shadow: none; }
 [data-zp-texture="flat"] .zp-badge-checker { border-color: var(--zp-border-strong); }
 
 @media (max-width: 680px) {

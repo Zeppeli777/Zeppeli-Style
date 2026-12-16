@@ -1,32 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
   <defs>
-    <radialGradient id="green-steel" cx="33%" cy="24%" r="82%">
-      <stop stop-color="#eef8c4"/>
-      <stop offset=".18" stop-color="#b0d68c"/>
-      <stop offset=".42" stop-color="#6ca66b"/>
-      <stop offset=".64" stop-color="#3a7759"/>
-      <stop offset=".83" stop-color="#17473b"/>
-      <stop offset=".94" stop-color="#1e493d"/>
-      <stop offset="1" stop-color="#7c9c77"/>
+    <radialGradient id="green-steel" cx="32%" cy="24%" r="82%">
+      <stop stop-color="#c8ddd2"/>
+      <stop offset=".16" stop-color="#7fa898"/>
+      <stop offset=".42" stop-color="#487566"/>
+      <stop offset=".68" stop-color="#254840"/>
+      <stop offset=".86" stop-color="#112522"/>
+      <stop offset=".95" stop-color="#18342e"/>
+      <stop offset="1" stop-color="#537268"/>
     </radialGradient>
-    <radialGradient id="warm-rim" cx="80%" cy="80%" r="48%">
-      <stop stop-color="#f4d06a" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#f4d06a" stop-opacity="0"/>
+    <radialGradient id="warm-rim" cx="82%" cy="82%" r="48%">
+      <stop stop-color="#e8bc52" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#e8bc52" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="patina-mottle" cx="68%" cy="32%" r="44%">
+      <stop stop-color="#142723" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#142723" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="sphere-edge"><circle cx="60" cy="60" r="58"/></clipPath>
     <path id="steel-grooves" d="M24 35 Q36 23 53 18 Q71 20 85 31 Q92 47 88 65 Q76 80 57 84 Q39 82 24 69 Q19 53 24 35 Z
       M24 35 Q16 33 5 39 M53 18 Q53 7 47 0 M85 31 Q99 27 105 18
       M88 65 Q107 72 119 65 M57 84 Q58 102 51 119 M24 69 Q12 79 8 91"/>
   </defs>
-  <circle cx="60" cy="60" r="58.5" fill="url(#green-steel)" stroke="#15372e" stroke-width="2.6"/>
+  <circle cx="60" cy="60" r="58.5" fill="url(#green-steel)" stroke="#0f211d" stroke-width="2.8"/>
   <g clip-path="url(#sphere-edge)">
+    <circle cx="60" cy="60" r="58" fill="url(#patina-mottle)"/>
     <circle cx="60" cy="60" r="58" fill="url(#warm-rim)"/>
-    <path d="M23 29 Q36 10 57 9 Q48 12 42 17 Q30 21 23 29Z" fill="#f7fcd2" opacity=".9"/>
-    <path d="M91 87 Q103 79 110 64 Q108 81 97 92Z" fill="#e6cf8b" opacity=".52"/>
+    <path d="M23 29 Q36 10 57 9 Q48 12 42 17 Q30 21 23 29Z" fill="#dcece2" opacity=".78"/>
+    <path d="M91 87 Q103 79 110 64 Q108 81 97 92Z" fill="#d9b96f" opacity=".46"/>
     <g fill="none" stroke-linejoin="round">
-      <use href="#steel-grooves" stroke="#cde4a8" stroke-width="4.5" transform="translate(.6 1.2)"/>
-      <use href="#steel-grooves" stroke="#1c4436" stroke-width="3.7"/>
-      <use href="#steel-grooves" stroke="#0c2622" stroke-width="1.5"/>
+      <use href="#steel-grooves" stroke="#9ec0b0" stroke-width="4.4" transform="translate(.6 1.2)" opacity=".75"/>
+      <use href="#steel-grooves" stroke="#132b25" stroke-width="4"/>
+      <use href="#steel-grooves" stroke="#071210" stroke-width="1.8"/>
     </g>
   </g>
 </svg>

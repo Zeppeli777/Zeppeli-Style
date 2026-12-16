@@ -134,7 +134,7 @@ onUnmounted(() => window.removeEventListener('hashchange', navigate))
         </div>
       </section>
       <div class="cards">
-        <ZpPanel>
+        <ZpPanel background="leather">
           <ZpBadge tone="gold">精选手记</ZpBadge>
           <h2><a href="#journal">球面上的六道刻线</a></h2>
           <p>从封面插图到阅读进度标记，记录一枚铁球的两种尺度。</p>
