@@ -256,6 +256,71 @@
     inset 0 2px 3px rgb(16 6 2 / .64),
     0 1px 0 rgb(212 156 96 / .28);
 }
+
+/* 那不勒斯深紫天鹅绒面板（Spin vector purple velvet + 重铸古黄铜双框与球头铆钉） */
+.zp-velvet {
+  border: 2.5px solid #966b1d;
+  background-color: #27113e;
+  background-image: var(--zp-velvet-texture);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 160px 160px;
+  color: #fcf1d6;
+  box-shadow:
+    0 3px 0 #3f2806,
+    0 6px 0 #241504,
+    0 20px 38px -10px rgb(24 10 38 / .68),
+    inset 0 0 0 1.5px rgb(252 224 136 / .72),
+    inset 0 0 0 5px #1e0d31,
+    inset 0 0 0 6.5px rgb(224 178 72 / .72),
+    inset 0 18px 36px rgb(6 2 14 / .56);
+  overflow: hidden;
+}
+.zp-velvet > * { position: relative; z-index: 1; }
+.zp-velvet a { color: #f6d57a; }
+.zp-velvet h2, .zp-velvet h3 { color: #fff7e2; text-shadow: 0 2px 3px rgb(12 4 24 / .75); }
+.zp-velvet p { color: #e2d4f0; }
+.zp-velvet::before,
+.zp-velvet::after {
+  left: 12px;
+  right: 12px;
+  height: 11px;
+  filter: drop-shadow(0 2px 2px rgb(8 3 16 / .76));
+}
+.zp-velvet::before { top: 12px; }
+.zp-velvet::after { bottom: 12px; }
+
+/* 开箱即用独立材质背景工具类（可直接加到任意容器上） */
+.zp-surface-parchment {
+  background-color: var(--zp-surface-page);
+  background-image: var(--zp-parchment-texture);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 96px 96px, 240px 240px;
+  color: var(--zp-text-primary);
+}
+.zp-surface-leather {
+  background-color: #5b351b;
+  background-image: var(--zp-leather-texture);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 220px 220px, 100% 100%;
+  color: #f9edd4;
+}
+.zp-surface-velvet {
+  background-color: #27113e;
+  background-image: var(--zp-velvet-texture);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 160px 160px;
+  color: #fcf1d6;
+}
+.zp-surface-gold {
+  background-color: #d69c1c;
+  background-image:
+    var(--zp-hammered-gold),
+    linear-gradient(180deg, #fce28b 0%, #dfa425 48%, #9e6b0b 100%);
+  color: #241604;
+}
+.zp-surface-steel {
+  background-color: #2b5a4d;
+  background-image:
+    var(--zp-forged-steel),
+    linear-gradient(180deg, #528775 0%, #316455 50%, #193a31 100%);
+  color: #f6fbf8;
+}
 .zp-nav, .zp-nav-links, .zp-action, .zp-drawer header, .zp-progress-label {
   display: flex;
   align-items: center;
@@ -780,8 +845,23 @@
   border-color: var(--zp-ink-900);
   box-shadow: var(--zp-shadow-card);
 }
+[data-zp-texture="flat"] .zp-velvet {
+  background-color: var(--zp-purple-900);
+  background-image: none;
+  border-color: var(--zp-gold-500);
+  box-shadow: var(--zp-shadow-card);
+}
 [data-zp-texture="flat"] .zp-leather h2,
-[data-zp-texture="flat"] .zp-leather p { text-shadow: none; }
+[data-zp-texture="flat"] .zp-leather p,
+[data-zp-texture="flat"] .zp-velvet h2,
+[data-zp-texture="flat"] .zp-velvet p { text-shadow: none; }
+[data-zp-texture="flat"] .zp-surface-parchment,
+[data-zp-texture="flat"] .zp-surface-leather,
+[data-zp-texture="flat"] .zp-surface-velvet,
+[data-zp-texture="flat"] .zp-surface-gold,
+[data-zp-texture="flat"] .zp-surface-steel {
+  background-image: none;
+}
 [data-zp-texture="flat"] .zp-action {
   background: var(--zp-brand-primary);
   border-color: var(--zp-border-strong);

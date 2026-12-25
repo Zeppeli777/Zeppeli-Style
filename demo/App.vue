@@ -31,7 +31,12 @@ const stages = [
   { id: 'trail', state: 'current', title: '穿过丘陵', detail: '沿着山脊前进，在第二座界碑记录里程。' },
   { id: 'finish', state: 'upcoming', title: '抵达终点', detail: '汇总各段用时，归档本次行程。' },
 ] as const
-const progressExample = '<ZpProgress label="赛段进度" :value="62" />'
+const progressExample = `<ZpPanel background="leather">
+  <ZpBadge tone="gold">马鞍压花皮</ZpBadge>
+  <ZpProgress label="赛段进度" :value="62" />
+</ZpPanel>
+
+<!-- 也可选 background="paper" | "grid" | "velvet"，或给任意容器加 .zp-surface-leather / .zp-surface-velvet -->`
 const iconExample = '<ZpSteelBall :size="24" label="赛段起点" />'
 const chart = ref<'bar' | 'line'>('bar')
 const contentsOpen = ref(false)
@@ -109,9 +114,9 @@ onUnmounted(() => window.removeEventListener('hashchange', navigate))
           </ZpPanel>
         </template>
         <template #usage>
-          <ZpPanel><h2 class="log-title">在页面中插入进度条</h2>
-            <p>从 zeppeli-style 导入 ZpProgress，并在应用入口引入组件库样式。如需切换为素面平涂样式，可在根元素设置 data-zp-texture="flat"。</p>
-            <ZpCodeBlock title="Vue · 进度条" :code="progressExample" />
+          <ZpPanel><h2 class="log-title">开箱材质面板与进度条</h2>
+            <p>从 zeppeli-style 导入 ZpPanel、ZpProgress 并引入样式后，可直接通过 background="paper | grid | leather | velvet" 切换羊皮纸、测绘格、做旧栗棕马鞍压花皮与那不勒斯深紫天鹅绒；也可直接加 .zp-surface-leather、.zp-surface-velvet 类或引用 --zp-leather-texture、--zp-velvet-texture、--zp-hammered-gold、--zp-forged-steel 变量。如需素面平涂样式，在根元素设置 data-zp-texture="flat"。</p>
+            <ZpCodeBlock title="Vue · 材质面板与进度条" :code="progressExample" />
           </ZpPanel>
         </template>
       </ZpTabs>
