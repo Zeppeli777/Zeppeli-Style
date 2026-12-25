@@ -12,7 +12,8 @@ test('switch project views using the keyboard and copy the Vue example', async (
   const usage = page.getByRole('tabpanel', { name: '组件用法' })
   await usage.getByRole('button', { name: '复制代码' }).click()
   await expect(usage.getByRole('status')).toHaveText('已复制')
-  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(await usage.locator('code').textContent())
+  const copied = await page.evaluate(() => navigator.clipboard.readText())
+  expect(copied.replace(/\r\n/g, '\n')).toBe(await usage.locator('code').textContent())
 })
 
 test('select code for manual copying on a narrow screen', async ({ page }) => {
